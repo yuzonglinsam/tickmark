@@ -128,4 +128,4 @@ Original code © Sam Yu, MIT licence.
 
 ## Related project
 
-[LedgerLens](https://github.com/yuzonglinsam/ledgerlens) is a separately developed, locally run Python/Streamlit toolkit for journal-entry analytics, general-ledger quality checks and Excel workpaper migration. Both projects are presented together in Sam Yu's financial data and automation portfolio; they remain separate products and repositories.
+[LedgerLens](https://github.com/yuzonglinsam/ledgerlens) — my open-source Python/Streamlit toolkit for audit analytics, 13 journal-entry checks and Excel workpaper automation. [PyPI](https://pypi.org/project/ledgerlens/).
