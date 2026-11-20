@@ -125,3 +125,7 @@ Data: SEC EDGAR (public domain). Built with open-source software — see [THIRD_
 Original code © Sam Yu, MIT licence.
 
 **Author:** Sam Yu — BBA (Accounting & Data Analytics), The University of Hong Kong · samuel_yu@connect.hku.hk
+
+## Related project
+
+[LedgerLens](https://github.com/yuzonglinsam/ledgerlens) is a separately developed, locally run Python/Streamlit toolkit for journal-entry analytics, general-ledger quality checks and Excel workpaper migration. Both projects are presented together in Sam Yu's financial data and automation portfolio; they remain separate products and repositories.
